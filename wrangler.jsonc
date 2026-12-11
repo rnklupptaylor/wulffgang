@@ -4,7 +4,7 @@
   "assets": { "directory": "./build/deploy" },
   "workers_dev": true,
   // Own address; the workers.dev address above keeps working.
-  "routes": [{ "pattern": "wulffgang.smallscope.org", "custom_domain": true }],
+  "routes": [{ "pattern": "wulffgang.tinymatter.org", "custom_domain": true }],
   "preview_urls": true,
   "previews": {}
 }

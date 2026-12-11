@@ -2,7 +2,7 @@
 
 Interactive teaching app for the unit **Nucleation & Growth → Growth → Wulff construction**
 in the bachelor lecture *Introduction to Interface Engineering* (Prof. R. N. Klupp Taylor,
-FAU Erlangen-Nürnberg). Companion app to [SupersAPPturated](https://supers-app-turated.smallscope.org/)
+FAU Erlangen-Nürnberg). Companion app to [SupersAPPturated](https://supers-app-turated.tinymatter.org/)
 (nucleation & growth) and [δropwγse](https://dropwyse.netlify.app/) (wetting).
 
 ## What it does
@@ -76,7 +76,7 @@ the "Try this" exercises are collapsed fold-out panels to keep everything on one
 
 Pure static site: no dependencies, no external requests.
 
-* **Live:** <https://wulffgang.smallscope.org> (branch `main`)
+* **Live:** <https://wulffgang.tinymatter.org> (branch `main`)
 * **Development preview:** <https://dev-wulffgang.ipt-apps.workers.dev> (branch `dev`)
 * Hosted on Cloudflare Workers (static assets). `npm run build` copies the app into
   `build/deploy`, and `npx wrangler deploy` publishes it (see `wrangler.jsonc`).
